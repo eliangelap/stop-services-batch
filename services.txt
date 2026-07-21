@@ -1,0 +1,10 @@
+PostgreSQL_For_Odoo
+postgresql-x64-18
+FirebirdGuardianDefaultInstance
+FirebirdServerDefaultInstance
+MySQL
+MSSQL$MODERNIZA
+SQLAgent$MODERNIZA
+SQLBrowser
+AnyDesk
+TeamViewer
